@@ -1,0 +1,13 @@
+
+{
+  "name": "rekber-by-zikzak",
+  "version": "1.0.0",
+  "description": "Telegram Rekber Payment Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "grammy": "^1.39.2"
+  }
+}
